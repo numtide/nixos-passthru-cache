@@ -149,7 +149,7 @@ in
         locations."=/nix-cache-info" = {
           alias = "${./nix-cache-info}";
           extraConfig = ''
-            add_header Content-Type text/x-nix-cache-info;
+            default_type text/x-nix-cache-info;
           '';
         };
         # VTS status page
